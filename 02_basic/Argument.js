@@ -8,3 +8,21 @@ function avg(a,b ,c) {
 } 
 
 avg(10, 20, 30);
+
+
+function numSum(n){
+ 
+       let sum = 0;
+
+       for(let i = 0; i < n; i++){
+         
+       
+          sum += i;
+        
+
+       }
+
+       return sum;
+}
+
+console.log(numSum(5));
